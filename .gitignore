@@ -1,0 +1,30 @@
+# Build outputs
+target/
+
+# Temporary & Runtime
+.playwright-mcp/
+*.log
+/uploads/
+src/main/webapp/exam_data/*.xml
+!src/main/webapp/exam_data/.gitkeep
+
+# IDE (any)
+.vscode/
+.idea/
+*.iml
+.nb-gradle/
+nbproject/
+
+# Compiled
+*.class
+*.war
+*.ear
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.claude/*
+*.env
