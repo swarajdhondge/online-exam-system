@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN" "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<!--
+  HIBERNATE CONFIGURATION TEMPLATE
+
+  This is a template file for hibernate.cfg.xml
+
+  SETUP INSTRUCTIONS:
+  1. Copy this file and rename it to: hibernate.cfg.xml
+  2. Replace the placeholder values below with your actual database credentials:
+     - YOUR_DB_HOST: Usually "localhost" for local development
+     - YOUR_DB_PORT: Default PostgreSQL port is "5432"
+     - YOUR_DB_USERNAME: Your PostgreSQL username (e.g., "postgres")
+     - YOUR_DB_PASSWORD: Your PostgreSQL password
+
+  IMPORTANT: Never commit hibernate.cfg.xml with real credentials to version control!
+-->
+<hibernate-configuration>
+  <session-factory>
+    <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQL10Dialect</property>
+    <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+
+    <!-- Replace these placeholders with your actual database connection details -->
+    <property name="hibernate.connection.url">jdbc:postgresql://YOUR_DB_HOST:YOUR_DB_PORT/online_exam</property>
+    <property name="hibernate.connection.username">YOUR_DB_USERNAME</property>
+    <property name="hibernate.connection.password">YOUR_DB_PASSWORD</property>
+
+    <property name="hibernate.show_sql">true</property>
+    <property name="hibernate.format_sql">true</property>
+    <property name="hibernate.hbm2ddl.auto">update</property>
+    <mapping resource="hibernate.hbm.xml"/>
+  </session-factory>
+</hibernate-configuration>
