@@ -28,3 +28,6 @@ desktop.ini
 # Environment / secrets
 .claude/*
 *.env
+
+# Temp files
+nul
